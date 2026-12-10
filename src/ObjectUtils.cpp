@@ -152,7 +152,7 @@ void ObjectUtils::unpackSpriteRecursively(
     SpriteType type
 ) {
     bool disableSpinningCoins = Mod::get()->getSettingValue<bool>("disable_spinning_coins");
-    if (!((object->m_objectID == 1329) && !disableSpinningCoins)) {
+    if (object->m_objectID == 1329 && disableSpinningCoins) { // If you don't fucking work now
         return;
     }
     float savedRotX = object->getRotationX();
