@@ -5,7 +5,7 @@
 	},
 	"id": "iliashdz.bismuth",
 	"name": "Bismuth (experimental)",
-	"version": "v1.1.1-alpha",
+	"version": "v1.1.2-alpha",
 	"developer": "IliasHDZ",
 	"description": "Rendering optimization mod",
 	"dependencies": {
@@ -63,6 +63,12 @@
 			"type": "bool",
 			"default": false,
 			"description": "Disables the pulsing of objects that pulse to the song"
+		},
+		"disable_spinning_coins": {
+			"name": "Disable spinning coins",
+			"type": "bool",
+			"default": true,
+			"description": "Disables the spinning of coins, may require a restart"
 		}
 	}
 }

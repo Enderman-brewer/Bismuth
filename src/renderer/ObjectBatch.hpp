@@ -31,6 +31,7 @@ public:
         : renderer(renderer)
     {
         enableSpriteMeshes = Mod::get()->getSettingValue<bool>("enable_sprite_meshes");
+        disableSpinningCoins = Mod::get()->getSettingValue<bool>("disable_spinning_coins");
     }
 
     SpriteVertexTransforms getSpriteVertexTransform(
@@ -86,6 +87,7 @@ private:
     Renderer& renderer;
 
     bool enableSpriteMeshes;
+    bool disableSpinningCoins;
 
     SpriteSheet spriteSheetFilter = (SpriteSheet)-1;
 

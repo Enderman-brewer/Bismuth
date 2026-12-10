@@ -151,6 +151,9 @@ void ObjectUtils::unpackSpriteRecursively(
     ReceiveUnpackedSpriteFunc func,
     SpriteType type
 ) {
+    if (!((object->m_objectID == 1329) && !disableSpinningCoins)) {
+        return;
+    }
     float savedRotX = object->getRotationX();
     float savedRotY = object->getRotationY();
     float savedScaleX = object->getScaleX();
