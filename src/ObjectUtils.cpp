@@ -151,6 +151,7 @@ void ObjectUtils::unpackSpriteRecursively(
     ReceiveUnpackedSpriteFunc func,
     SpriteType type
 ) {
+    bool disableSpinningCoins = Mod::get()->getSettingValue<bool>("disable_spinning_coins");
     if (!((object->m_objectID == 1329) && !disableSpinningCoins)) {
         return;
     }
